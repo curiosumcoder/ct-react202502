@@ -1,3 +1,5 @@
+> ⚠️ Está obsoleto y sin mantenimiento; no se actualizarán sus dependencias.
+
 # React Intermedio
 Material relacionado con el curso de React Intermedio impartido para UCenfotec Febrero 2025.
 
